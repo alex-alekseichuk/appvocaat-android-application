@@ -1,0 +1,23 @@
+# Built application files
+*.apk
+*.ap_
+
+# Files for the Dalvik VM
+*.dex
+
+# Generated files
+bin/
+build/
+gen/
+
+# Eclipse IDE project files (machine-specific)
+.classpath
+.project
+.settings/
+
+# Local configuration file (SDK path, machine-specific)
+local.properties
+
+# Android Studio (if opened with a newer toolchain)
+.idea/
+*.iml
